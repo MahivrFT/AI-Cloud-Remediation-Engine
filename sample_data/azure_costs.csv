@@ -1,0 +1,4 @@
+subscription_id,resource_id,resource_name,service_name,meter_category,region,cost,usage_quantity,usage_date,tags,provisioning_state,sku,utilization
+sub-001,res-vm-003,qa-vm-003,Virtual Machine,Compute,eastus,45.00,18,2026-06-01,{"environment":"qa"},Running,Standard_B1ms,6.0
+sub-001,res-publicip-001,qa-publicip-001,Public IP,Networking,eastus,2.00,1,2026-06-01,{"environment":"qa"},Succeeded,,
+sub-001,res-disk-003,qa-disk-003,Managed Disk,Storage,eastus,5.00,1,2026-06-01,{"environment":"qa"},Succeeded,,

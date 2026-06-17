@@ -1,0 +1,40 @@
+{
+  "value": [
+    {
+      "id": "/subscriptions/sub-001/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/dev-disk-001",
+      "name": "dev-disk-001",
+      "type": "Microsoft.Compute/disks",
+      "properties": {
+        "managedBy": null,
+        "diskSizeGb": 128
+      },
+      "tags": {
+        "environment": "dev"
+      }
+    },
+    {
+      "id": "/subscriptions/sub-001/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/dev-publicip-001",
+      "name": "dev-publicip-001",
+      "type": "Microsoft.Network/publicIPAddresses",
+      "properties": {
+        "ipAddress": "52.160.10.1"
+      },
+      "tags": {
+        "environment": "dev"
+      }
+    },
+    {
+      "id": "/subscriptions/sub-001/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/dev-vm-001",
+      "name": "dev-vm-001",
+      "type": "Microsoft.Compute/virtualMachines",
+      "properties": {
+        "hardwareProfile": {
+          "vmSize": "Standard_B1ms"
+        }
+      },
+      "tags": {
+        "environment": "dev"
+      }
+    }
+  ]
+}

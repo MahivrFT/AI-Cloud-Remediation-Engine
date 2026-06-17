@@ -1,0 +1,79 @@
+{
+  "costs": [
+    {
+      "subscription_id": "sub-001",
+      "resource_id": "res-vm-001",
+      "resource_name": "dev-vm-001",
+      "service_name": "Virtual Machine",
+      "meter_category": "Compute",
+      "region": "eastus",
+      "cost": 120.75,
+      "usage_quantity": 72,
+      "usage_date": "2026-06-01",
+      "tags": {"environment": "dev", "owner": "team-a"},
+      "provisioning_state": "Running",
+      "sku": "Standard_D2s_v3",
+      "utilization": 8.5
+    },
+    {
+      "subscription_id": "sub-001",
+      "resource_id": "res-storage-001",
+      "resource_name": "prod-storage",
+      "service_name": "Storage Account",
+      "meter_category": "Storage",
+      "region": "westus2",
+      "cost": 55.10,
+      "usage_quantity": 2300,
+      "usage_date": "2026-06-01",
+      "tags": {"environment": "prod"},
+      "provisioning_state": "Succeeded",
+      "sku": "Standard_LRS",
+      "utilization": 22.0
+    },
+    {
+      "subscription_id": "sub-001",
+      "resource_id": "res-vm-002",
+      "resource_name": "test-vm-002",
+      "service_name": "Virtual Machine",
+      "meter_category": "Compute",
+      "region": "eastus2",
+      "cost": 20.40,
+      "usage_quantity": 12,
+      "usage_date": "2026-06-01",
+      "tags": null,
+      "provisioning_state": "Stopped",
+      "sku": "Standard_B1ms",
+      "utilization": 0.0
+    },
+    {
+      "subscription_id": "sub-001",
+      "resource_id": "res-sql-001",
+      "resource_name": "analytics-db",
+      "service_name": "SQL Database",
+      "meter_category": "Database",
+      "region": "centralus",
+      "cost": 190.0,
+      "usage_quantity": 135,
+      "usage_date": "2026-06-01",
+      "tags": {"environment": "prod", "project": "analytics"},
+      "provisioning_state": "Succeeded",
+      "sku": "Standard_S2",
+      "utilization": 45.0
+    },
+    {
+      "subscription_id": "sub-001",
+      "resource_id": "res-storage-002",
+      "resource_name": "backup-storage",
+      "service_name": "Storage Account",
+      "meter_category": "Storage",
+      "region": "eastus",
+      "cost": 12.20,
+      "usage_quantity": 1200,
+      "usage_date": "2026-06-01",
+      "tags": null,
+      "provisioning_state": "Succeeded",
+      "sku": "Standard_GRS",
+      "utilization": 10.0
+    }
+  ]
+}
